@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    [OPSIONAL / TIDAK DIPAKAI DI VERSI SPEED LKS]
+    Di OrderListActivity cukup 1 baris: `b.toolbar.menu.add("Segarkan")...`.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_refresh"
+        android:title="Segarkan"
+        app:showAsAction="never" />
+</menu>

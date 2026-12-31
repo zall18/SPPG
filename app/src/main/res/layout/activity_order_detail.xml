@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    VERSI SPEED LKS (AKTIF) ~115 BARIS (DARI 300 BARIS!)
+    KENAPA MENDING DIPANGKAS?
+    - Di versi panjang PDF ada 18 TextView terpisah (label+value satu per satu) di dalam 5 CardView.
+    - Di versi Speed LKS, ringkasan tanggal+catatan, info sekolah, dan info supplier masing-masing
+      cukup 1 TextView multi-baris rapi -> memotong hampir 200 baris XML tapi 100% data tetap tampil!
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Sppg.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:title="Detail Pesanan" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ScrollView
+            android:id="@+id/scrollContent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <!-- 1. Header Pesanan & Info Tanggal/Catatan -->
+                <com.google.android.material.card.MaterialCardView style="@style/Widget.Sppg.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                            <TextView android:id="@+id/tvOrderNumber" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/sppg_text_primary" android:textSize="19sp" android:textStyle="bold" />
+                            <TextView android:id="@+id/tvStatus" style="@style/Widget.Sppg.StatusBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        </LinearLayout>
+                        <TextView android:id="@+id/tvOrderMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:lineSpacingExtra="3dp" android:textColor="@color/sppg_text_secondary" android:textSize="14sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- 2. Sekolah & Supplier -->
+                <com.google.android.material.card.MaterialCardView style="@style/Widget.Sppg.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                        <TextView style="@style/Text.Sppg.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sekolah Penerima" />
+                        <TextView android:id="@+id/tvSchoolInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/sppg_text_primary" android:textSize="14sp" />
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="10dp" android:background="@color/sppg_divider" />
+                        <TextView style="@style/Text.Sppg.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Supplier" />
+                        <TextView android:id="@+id/tvSupplierInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/sppg_text_primary" android:textSize="14sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- 3. Daftar Bahan Baku & Total -->
+                <com.google.android.material.card.MaterialCardView style="@style/Widget.Sppg.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                        <TextView style="@style/Text.Sppg.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="14dp" android:text="Daftar Bahan Baku" />
+                        <LinearLayout android:id="@+id/llItems" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                        <TextView android:id="@+id/tvTotalSummary" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="14dp" android:textColor="@color/sppg_primary" android:textSize="15sp" android:textStyle="bold" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- 4. Tombol Ubah Status Dinamis -->
+                <com.google.android.material.card.MaterialCardView style="@style/Widget.Sppg.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:layout_marginBottom="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                        <TextView style="@style/Text.Sppg.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ubah Status Pesanan" />
+                        <TextView android:id="@+id/tvActionHint" style="@style/Text.Sppg.Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" />
+                        <LinearLayout android:id="@+id/llStatusActions" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </ScrollView>
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/layoutError"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView android:id="@+id/tvError" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textColor="@color/sppg_error" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnRetry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Coba Lagi" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

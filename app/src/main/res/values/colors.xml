@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#FF2E7D32</color>
+
+    <!-- Palet warna SPPG Supplier (sesuai desain Modul PDF) -->
+    <color name="sppg_primary">#2E7D32</color>
+    <color name="sppg_primary_dark">#1B5E20</color>
+    <color name="sppg_primary_container">#E8F5E9</color>
+    <color name="sppg_background">#F4F6F4</color>
+    <color name="sppg_surface">#FFFFFF</color>
+    <color name="sppg_text_primary">#212121</color>
+    <color name="sppg_text_secondary">#616161</color>
+    <color name="sppg_divider">#E0E0E0</color>
+    <color name="sppg_error">#C62828</color>
+
+    <!-- Warna badge status pesanan: Pending (kuning), Diproses (biru), Dikirim (hijau) -->
+    <color name="status_pending_text">#8A5A00</color>
+    <color name="status_pending_bg">#FFF1CC</color>
+    <color name="status_processing_text">#0D47A1</color>
+    <color name="status_processing_bg">#DCEBFF</color>
+    <color name="status_shipped_text">#1B5E20</color>
+    <color name="status_shipped_bg">#DDF3DF</color>
+    <color name="status_unknown_text">#424242</color>
+    <color name="status_unknown_bg">#E0E0E0</color>
+</resources>

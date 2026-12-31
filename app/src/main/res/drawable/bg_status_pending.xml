@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    [OPSIONAL / TIDAK DIPAKAI DI VERSI SPEED LKS]
+    KENAPA MENDING DIPANGKAS SAAT LOMBA?
+    4 file drawable bg_status_*.xml sudah digantikan 5 baris GradientDrawable di FormatUtils.applyBadge()!
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/status_pending_bg" />
+    <corners android:radius="16dp" />
+</shape>

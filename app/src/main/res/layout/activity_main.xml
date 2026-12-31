@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    [OPSIONAL / TIDAK DIPAKAI DI VERSI SPEED LKS]
+    KENAPA TIDAK PERLU SAAT LOMBA?
+    MainActivity hanya mengecek token lalu langsung startActivity(...) + finish() tanpa setContentView.
+    Disimpan di sini hanya sebagai referensi struktur lengkap Modul PDF.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sppg_background"
+    tools:context=".MainActivity">
+
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center" />
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    [OPSIONAL / TIDAK DIPAKAI DI VERSI SPEED LKS]
+    KENAPA MENDING DIPANGKAS SAAT LOMBA?
+    Di DashboardActivity cukup 3 baris Kotlin: `b.toolbar.menu.add("Segarkan")...`
+    tanpa perlu membuat folder res/menu dan file XML menu terpisah!
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_refresh"
+        android:title="Segarkan"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_profile"
+        android:title="Profil"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="Keluar"
+        app:showAsAction="never" />
+</menu>

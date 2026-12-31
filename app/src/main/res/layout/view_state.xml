@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    [OPSIONAL / TIDAK DIPAKAI DI VERSI SPEED LKS]
+    KENAPA MENDING DIPANGKAS SAAT LOMBA?
+    File ini + StateViewHelper butuh 2 file ekstra dan <include> di tiap layout.
+    Di Versi Speed LKS, ProgressBar + TextView error langsung dipasang di layout halaman masing-masing.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sppg_background"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvStateMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:textColor="@color/sppg_text_secondary"
+        android:textSize="15sp"
+        tools:text="Memuat data..." />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRetry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Coba Lagi"
+        android:visibility="gone" />
+</LinearLayout>

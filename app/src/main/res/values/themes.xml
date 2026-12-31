@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        WAJIB parent Theme.Material3.Light.NoActionBar (bukan android:Theme.Material)!
+        Komponen Material 3 (TextInputLayout, MaterialCardView, Chip, MaterialToolbar)
+        akan crash jika tema aplikasi bukan turunan Theme.Material3 / Theme.MaterialComponents.
+    -->
+    <style name="Base.Theme.SPPG" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/sppg_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/sppg_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/sppg_primary_dark</item>
+        <item name="colorError">@color/sppg_error</item>
+        <item name="android:windowBackground">@color/sppg_background</item>
+        <item name="android:statusBarColor">@color/sppg_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.SPPG" parent="Base.Theme.SPPG" />
+
+    <!-- Toolbar hijau dengan teks & ikon putih seragam di Dashboard, List, dan Detail -->
+    <style name="Widget.Sppg.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/sppg_primary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="navigationIconTint">@color/white</item>
+        <item name="android:theme">@style/ThemeOverlay.Sppg.Toolbar</item>
+    </style>
+
+    <style name="ThemeOverlay.Sppg.Toolbar" parent="ThemeOverlay.Material3.Dark.ActionBar" />
+
+    <!-- Kartu putih sudut membulat 12dp agar semua tampilan kartu konsisten -->
+    <style name="Widget.Sppg.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/sppg_surface</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+
+    <!-- Badge status pesanan; warna background & teks diatur otomatis lewat StatusUi -->
+    <style name="Widget.Sppg.StatusBadge" parent="">
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/bg_status_unknown</item>
+    </style>
+
+    <style name="Text.Sppg.Label" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/sppg_text_secondary</item>
+    </style>
+
+    <style name="Text.Sppg.Value" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/sppg_text_primary</item>
+    </style>
+
+    <style name="Text.Sppg.SectionTitle" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/sppg_text_primary</item>
+    </style>
+</resources>
